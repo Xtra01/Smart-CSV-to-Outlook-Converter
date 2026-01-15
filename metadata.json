@@ -1,0 +1,5 @@
+{
+  "name": "Smart CSV to Outlook Converter",
+  "description": "Karmaşık veya düzensiz CSV dosyalarını Yapay Zeka ile analiz ederek Outlook ile %100 uyumlu import formatına dönüştüren araç.",
+  "requestFramePermissions": []
+}
